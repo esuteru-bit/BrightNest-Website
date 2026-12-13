@@ -98,7 +98,7 @@ footer{background:var(--text);padding:38px 5%}
 .footer-links a:hover{color:#fff}
 .footer-text{font-size:.78rem;color:rgba(255,255,255,.72);text-align:center;max-width:320px}
 
-.wa-float{position:fixed;bottom:28px;right:28px;z-index:9000;display:flex;align-items:center;gap:10px;background:#1A7F45;color:#fff;padding:13px 20px 13px 16px;border-radius:50px;font-size:.85rem;font-weight:700;box-shadow:0 4px 20px rgba(37,211,102,.45);transition:all .25s;text-decoration:none}
+.wa-float{position:fixed;bottom:28px;right:28px;z-index:9000;display:flex;align-items:center;gap:10px;background:#1A7F45;color:#fff;padding:13px 20px 13px 16px;border-radius:50px;font-size:.85rem;font-weight:700;box-shadow:0 4px 20px rgba(37,211,102,.45);transition:opacity .2s,background .25s,transform .25s,bottom .25s!important;text-decoration:none}
 .wa-float:hover{background:#156B39;transform:translateY(-3px)}
 .wa-float svg{width:22px;height:22px;fill:#fff;flex-shrink:0}
 
@@ -248,7 +248,7 @@ document.addEventListener('click', function(e){
     }
   }
 });
-(function(){var w=document.querySelector('.wa-float');if(!w)return;var t=0;function chk(){t=0;w.style.visibility='hidden';var r=w.getBoundingClientRect(),hit=false;[[r.left+2,r.top+2],[r.right-2,r.top+2],[r.left+2,r.bottom-2],[r.right-2,r.bottom-2],[(r.left+r.right)/2,(r.top+r.bottom)/2]].forEach(function(p){var e=document.elementFromPoint(p[0],p[1]);if(e&&e.closest('a,button,input,select,textarea,label,form,footer'))hit=true;});w.style.visibility=hit?'hidden':'';}function q(){if(!t)t=requestAnimationFrame(chk);}addEventListener('scroll',q,{passive:true});addEventListener('resize',q);addEventListener('load',q);document.addEventListener('transitionend',q);document.addEventListener('animationend',q);chk();})();
+(function(){var w=document.querySelector('.wa-float');if(!w)return;var L=[].slice.call(document.querySelectorAll('a,button,input,select,textarea,label,form,footer')).filter(function(e){return e!==w&&!w.contains(e);}),t=0,h=null;function over(e,b){var r=e.getBoundingClientRect(),x1=Math.max(r.left,b.left),y1=Math.max(r.top,b.top),x2=Math.min(r.right,b.right),y2=Math.min(r.bottom,b.bottom);if(x2<=x1||y2<=y1)return false;for(var p=e.parentElement;p&&p!==document.body;p=p.parentElement){var s=getComputedStyle(p);if(s.overflowX!=='visible'||s.overflowY!=='visible'){var c=p.getBoundingClientRect();x1=Math.max(x1,c.left);y1=Math.max(y1,c.top);x2=Math.min(x2,c.right);y2=Math.min(y2,c.bottom);if(x2<=x1||y2<=y1)return false;}}return getComputedStyle(e).visibility!=='hidden';}function chk(){t=0;var b=w.getBoundingClientRect(),hit=L.some(function(e){return over(e,b);});if(hit===h)return;h=hit;w.style.opacity=hit?'0':'';w.style.pointerEvents=hit?'none':'';if(hit){w.setAttribute('tabindex','-1');w.setAttribute('aria-hidden','true');}else{w.removeAttribute('tabindex');w.removeAttribute('aria-hidden');}}function q(){if(!t)t=requestAnimationFrame(chk);}addEventListener('scroll',q,{passive:true});addEventListener('resize',q);addEventListener('load',q);w.addEventListener('transitionend',function(e){if(e.propertyName==='bottom')q();});chk();})();
 </script>
 
 </body>
