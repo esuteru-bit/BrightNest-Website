@@ -1,3 +1,9 @@
 /nettoyage-appartement-montpellier.html   /nettoyage-appartement-montpellier   301!
 /nettoyage-airbnb-montpellier.html        /nettoyage-airbnb-montpellier        301!
 /menage-ponctuel-montpellier.html         /menage-ponctuel-montpellier         301!
+
+http://www.brightnestservices.fr/*    https://brightnestservices.fr/:splat   301!
+https://www.brightnestservices.fr/*   https://brightnestservices.fr/:splat   301!
+
+/README.md      /404.html   404!
+/TARIFS-OU.md   /404.html   404!

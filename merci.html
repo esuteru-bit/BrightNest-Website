@@ -73,11 +73,11 @@ h1 em{color:var(--green);font-style:italic}
 .wa-mention{margin-top:20px;font-size:.82rem;color:var(--muted)}
 .wa-mention a{color:var(--green);font-weight:600}
 
-footer{background:var(--text);padding:24px 5%;text-align:center}
-.footer-logo{font-family:'Cormorant Garamond',serif;font-size:1.1rem;font-weight:700;margin-bottom:6px}
-.footer-logo .bright{color:#fff}
+
+
+footer{background:var(--text);padding:38px 5%}.footer-inner{max-width:1140px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:14px}.footer-logo{font-family:'Cormorant Garamond',serif;font-size:1.15rem;font-weight:700}.footer-siret{width:100%;text-align:center;font-size:.72rem;color:rgba(255,255,255,.22);border-top:1px solid rgba(255,255,255,.08);padding-top:14px;margin-top:8px}.footer-links{display:flex;gap:14px 18px;flex-wrap:wrap;justify-content:center}.footer-links a{font-size:.76rem;color:rgba(255,255,255,.35);transition:color .2s}.footer-links a:hover{color:#fff}.footer-text{font-size:.78rem;color:rgba(255,255,255,.45);text-align:center;max-width:320px}@media(max-width:640px){.footer-inner{flex-direction:column;text-align:center}}.footer-logo .bright{color:#fff}
 .footer-logo .nest{color:var(--amber-light)}
-.footer-siret{font-size:.7rem;color:rgba(255,255,255,.25);margin-top:6px}
+
 
 @keyframes fadeUp{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:translateY(0)}}
 
@@ -132,8 +132,24 @@ footer{background:var(--text);padding:24px 5%;text-align:center}
 </main>
 
 <footer>
-  <div class="footer-logo"><span class="bright">Bright</span><span class="nest">Nest</span>&nbsp;<span style="color:rgba(255,255,255,.5)">Services</span></div>
-  <div class="footer-siret">SIRET 95162302400019 &nbsp;•&nbsp; Déclaration SAP n° SAP951623024 &nbsp;•&nbsp; <a href="/mentions-legales" style="color:inherit;text-decoration:underline;">Mentions légales</a> &nbsp;•&nbsp; <a href="/cgv" style="color:inherit;text-decoration:underline;">CGV</a> &nbsp;•&nbsp; <a href="/confidentialite" style="color:inherit;text-decoration:underline;">Confidentialité</a> &nbsp;•&nbsp; <a href="#" onclick="openCookiePrefs(event)" style="color:inherit;text-decoration:underline;">Gérer les cookies</a> &nbsp;•&nbsp; © 2026 BrightNest Services</div>
+  <div class="footer-inner">
+    <div class="footer-logo"><span class="bright">Bright</span><span class="nest">Nest</span><span style="color:rgba(255,255,255,.6)">&nbsp;Services</span></div>
+    <div class="footer-text">Ménage à domicile et nettoyage de locations saisonnières à Montpellier. Auto-entreprise déclarée.</div>
+    <div class="footer-links">
+      <a href="/">Accueil</a>
+      <a href="/nettoyage-appartement-montpellier">Ménage domicile</a>
+      <a href="/menage-ponctuel-montpellier">Ménage ponctuel</a>
+      <a href="/nettoyage-airbnb-montpellier">Airbnb</a>
+      <a href="/#contact">Contact</a>
+      <a href="/mentions-legales">Mentions légales</a>
+      <a href="/cgv">CGV</a>
+      <a href="/confidentialite">Confidentialité</a>
+      <a href="#" onclick="openCookiePrefs(event)">Gérer les cookies</a>
+    </div>
+  </div>
+  <div class="footer-siret"><a href="tel:+33758446510">07 58 44 65 10</a> &nbsp;•&nbsp; <a href="mailto:contact@brightnestservices.fr">contact@brightnestservices.fr</a> &nbsp;•&nbsp; Montpellier et communes voisines selon l'accès en transports en commun &nbsp;•&nbsp; Interventions du lundi au jeudi, sur rendez-vous</div>
+  <div class="footer-siret" style="border-top:none;padding-top:0;margin-top:0;">SIRET 95162302400019 &nbsp;•&nbsp; Déclaration SAP n° SAP951623024 &nbsp;•&nbsp; Assurance responsabilité civile professionnelle, attestation disponible sur demande &nbsp;•&nbsp; © 2026 BrightNest Services</div>
+  <div class="footer-siret" style="border-top:none;padding-top:0;margin-top:0;">*Pour les particuliers, dans les conditions légales.</div>
 </footer>
 
 </body>
