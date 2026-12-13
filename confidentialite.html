@@ -24,7 +24,7 @@
   <meta name="twitter:image:alt" content="BrightNest Services, ménage à domicile et Airbnb à Montpellier">
 <link rel="icon" type="image/svg+xml" href="/favicon.svg">
 <!-- Cookies : Google Analytics 4 n'est chargé qu'après consentement (Consent Mode v2) -->
-<script src="/cookie-consent.js?v=2"></script>
+<script src="/cookie-consent.js?v=3"></script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
@@ -34,13 +34,13 @@
   --green-dark: #124a3f;
   --green-light: #2d8f78;
   --green-pale: rgba(27,107,90,0.08);
-  --amber: #E8931A;
+  --amber: #E8931A; --amber-text: #9C5A00;
   --amber-light: #F5B04A;
   --amber-pale: rgba(232,147,26,0.10);
   --cream: #F8F5EF;
   --cream-dark: #EDE9E0;
   --text: #1C2826;
-  --muted: #5A6E6A;
+  --muted: #526561;
   --white: #FFFFFF;
   --radius: 14px;
   --shadow: 0 2px 16px rgba(27,107,90,0.08);
@@ -96,14 +96,14 @@ footer{background:var(--text);padding:38px 5%}
 .footer-logo{font-family:'Cormorant Garamond',serif;font-size:1.15rem;font-weight:700}
 .footer-logo .bright{color:#fff}
 .footer-logo .nest{color:var(--amber-light)}
-.footer-siret{width:100%;text-align:center;font-size:.72rem;color:rgba(255,255,255,.22);border-top:1px solid rgba(255,255,255,.08);padding-top:14px;margin-top:8px}
+.footer-siret{width:100%;text-align:center;font-size:.72rem;color:rgba(255,255,255,.72);border-top:1px solid rgba(255,255,255,.08);padding-top:14px;margin-top:8px}
 .footer-links{display:flex;gap:14px 18px;flex-wrap:wrap;justify-content:center}
-.footer-links a{font-size:.76rem;color:rgba(255,255,255,.35);transition:color .2s}
+.footer-links a{font-size:.76rem;color:rgba(255,255,255,.72);transition:color .2s}
 .footer-links a:hover{color:#fff}
-.footer-text{font-size:.78rem;color:rgba(255,255,255,.45);text-align:center;max-width:320px}
+.footer-text{font-size:.78rem;color:rgba(255,255,255,.72);text-align:center;max-width:320px}
 
-.wa-float{position:fixed;bottom:28px;right:28px;z-index:9000;display:flex;align-items:center;gap:10px;background:#25D366;color:#fff;padding:13px 20px 13px 16px;border-radius:50px;font-size:.85rem;font-weight:700;box-shadow:0 4px 20px rgba(37,211,102,.45);transition:all .25s;text-decoration:none}
-.wa-float:hover{background:#1ebe5d;transform:translateY(-3px)}
+.wa-float{position:fixed;bottom:28px;right:28px;z-index:9000;display:flex;align-items:center;gap:10px;background:#1A7F45;color:#fff;padding:13px 20px 13px 16px;border-radius:50px;font-size:.85rem;font-weight:700;box-shadow:0 4px 20px rgba(37,211,102,.45);transition:all .25s;text-decoration:none}
+.wa-float:hover{background:#156B39;transform:translateY(-3px)}
 .wa-float svg{width:22px;height:22px;fill:#fff;flex-shrink:0}
 
 @media(max-width:960px){
@@ -117,6 +117,7 @@ footer{background:var(--text);padding:38px 5%}
   .wa-float{padding:14px;border-radius:50%;bottom:20px;right:20px}
   .legal-table{font-size:.78rem}
 }
+.nav-logo,.nav-links a,.footer-links a{display:inline-flex;align-items:center;justify-content:center;min-height:44px;min-width:44px}.footer-links{row-gap:0}.hamburger{min-width:44px;min-height:44px;align-items:center;justify-content:center}.footer-siret a,.c-val a,.breadcrumb a,.zones-note a,p a:not([class]),div > a:not([class]),.tax-source a,.cf-email{padding:15px 0}.breadcrumb a:not([class]){padding:15px 1px}.form-group input,.form-group select,.btn-submit{min-height:44px}.form-check label{min-height:44px;display:flex;align-items:center}.form-check input{width:20px;height:20px;flex-shrink:0}
 </style>
 </head>
 <body>
@@ -259,6 +260,7 @@ document.addEventListener('click', function(e){
     }
   }
 });
+(function(){var w=document.querySelector('.wa-float');if(!w)return;var t=0;function chk(){t=0;w.style.visibility='hidden';var r=w.getBoundingClientRect(),hit=false;[[r.left+2,r.top+2],[r.right-2,r.top+2],[r.left+2,r.bottom-2],[r.right-2,r.bottom-2],[(r.left+r.right)/2,(r.top+r.bottom)/2]].forEach(function(p){var e=document.elementFromPoint(p[0],p[1]);if(e&&e.closest('a,button,input,select,textarea,label,form,footer'))hit=true;});w.style.visibility=hit?'hidden':'';}function q(){if(!t)t=requestAnimationFrame(chk);}addEventListener('scroll',q,{passive:true});addEventListener('resize',q);addEventListener('load',q);document.addEventListener('transitionend',q);document.addEventListener('animationend',q);chk();})();
 </script>
 
 </body>

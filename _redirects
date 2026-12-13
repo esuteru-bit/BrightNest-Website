@@ -5,5 +5,10 @@
 http://www.brightnestservices.fr/*    https://brightnestservices.fr/:splat   301!
 https://www.brightnestservices.fr/*   https://brightnestservices.fr/:splat   301!
 
-/README.md      /404.html   404!
-/TARIFS-OU.md   /404.html   404!
+/README.md   /404.html   404!
+/readme.md   /404.html   404!
+/Readme.md   /404.html   404!
+/ReadMe.md   /404.html   404!
+/README.MD   /404.html   404!
+/readme.MD   /404.html   404!
+/Readme.MD   /404.html   404!

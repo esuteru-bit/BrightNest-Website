@@ -11,7 +11,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
 <!-- Cookies : Google Analytics 4 n'est chargé qu'après consentement (Consent Mode v2) -->
-<script src="/cookie-consent.js?v=2"></script>
+<script src="/cookie-consent.js?v=3"></script>
 <script>
   document.addEventListener('DOMContentLoaded', function(){
     if(typeof gtag === 'function'){
@@ -24,12 +24,12 @@
   --green: #1B6B5A;
   --green-dark: #124a3f;
   --green-pale: rgba(27,107,90,0.08);
-  --amber: #E8931A;
+  --amber: #E8931A; --amber-text: #9C5A00;
   --amber-light: #F5B04A;
   --cream: #F8F5EF;
   --cream-dark: #EDE9E0;
   --text: #1C2826;
-  --muted: #5A6E6A;
+  --muted: #526561;
   --white: #FFFFFF;
   --shadow: 0 2px 16px rgba(27,107,90,0.08);
   --shadow-md: 0 4px 28px rgba(27,107,90,0.12);
@@ -57,7 +57,7 @@ h1 em{color:var(--green);font-style:italic}
 .subtitle{font-size:1rem;color:var(--muted);margin-bottom:36px;line-height:1.7}
 
 .next-steps{background:var(--cream);border-radius:10px;padding:24px 28px;margin-bottom:36px;text-align:left}
-.next-steps h3{font-family:'DM Sans',sans-serif;font-size:.72rem;font-weight:700;text-transform:uppercase;letter-spacing:.1em;color:var(--green);margin-bottom:16px}
+.next-steps h2{font-family:'DM Sans',sans-serif;font-size:.72rem;font-weight:700;text-transform:uppercase;letter-spacing:.1em;color:var(--green);margin-bottom:16px}
 .step-item{display:flex;gap:13px;align-items:flex-start;margin-bottom:14px}
 .step-item:last-child{margin-bottom:0}
 .step-num{width:26px;height:26px;background:var(--green);color:#fff;border-radius:50%;font-size:.78rem;font-weight:700;display:flex;align-items:center;justify-content:center;flex-shrink:0;margin-top:1px}
@@ -75,7 +75,7 @@ h1 em{color:var(--green);font-style:italic}
 
 
 
-footer{background:var(--text);padding:38px 5%}.footer-inner{max-width:1140px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:14px}.footer-logo{font-family:'Cormorant Garamond',serif;font-size:1.15rem;font-weight:700}.footer-siret{width:100%;text-align:center;font-size:.72rem;color:rgba(255,255,255,.22);border-top:1px solid rgba(255,255,255,.08);padding-top:14px;margin-top:8px}.footer-links{display:flex;gap:14px 18px;flex-wrap:wrap;justify-content:center}.footer-links a{font-size:.76rem;color:rgba(255,255,255,.35);transition:color .2s}.footer-links a:hover{color:#fff}.footer-text{font-size:.78rem;color:rgba(255,255,255,.45);text-align:center;max-width:320px}@media(max-width:640px){.footer-inner{flex-direction:column;text-align:center}}.footer-logo .bright{color:#fff}
+footer{background:var(--text);padding:38px 5%}.footer-inner{max-width:1140px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:14px}.footer-logo{font-family:'Cormorant Garamond',serif;font-size:1.15rem;font-weight:700}.footer-siret{width:100%;text-align:center;font-size:.72rem;color:rgba(255,255,255,.72);border-top:1px solid rgba(255,255,255,.08);padding-top:14px;margin-top:8px}.footer-links{display:flex;gap:14px 18px;flex-wrap:wrap;justify-content:center}.footer-links a{font-size:.76rem;color:rgba(255,255,255,.72);transition:color .2s}.footer-links a:hover{color:#fff}.footer-text{font-size:.78rem;color:rgba(255,255,255,.72);text-align:center;max-width:320px}@media(max-width:640px){.footer-inner{flex-direction:column;text-align:center}}.footer-logo .bright{color:#fff}
 .footer-logo .nest{color:var(--amber-light)}
 
 
@@ -85,6 +85,7 @@ footer{background:var(--text);padding:38px 5%}.footer-inner{max-width:1140px;mar
   .card{padding:36px 24px}
   .next-steps{padding:18px 20px}
 }
+.nav-logo,.nav-links a,.footer-links a{display:inline-flex;align-items:center;justify-content:center;min-height:44px;min-width:44px}.footer-links{row-gap:0}.hamburger{min-width:44px;min-height:44px;align-items:center;justify-content:center}.footer-siret a,.c-val a,.breadcrumb a,.zones-note a,p a:not([class]),div > a:not([class]),.tax-source a,.cf-email{padding:15px 0}.breadcrumb a:not([class]){padding:15px 1px}.form-group input,.form-group select,.btn-submit{min-height:44px}.form-check label{min-height:44px;display:flex;align-items:center}.form-check input{width:20px;height:20px;flex-shrink:0}
 </style>
 </head>
 <body>
@@ -106,14 +107,14 @@ footer{background:var(--text);padding:38px 5%}.footer-inner{max-width:1140px;mar
     <p class="subtitle">Je vous réponds personnellement sous 24 h ouvrées. Voici ce qui se passe maintenant.</p>
 
     <div class="next-steps">
-      <h3>Ce qui se passe ensuite</h3>
+      <h2>Ce qui se passe ensuite</h2>
       <div class="step-item">
         <div class="step-num">1</div>
         <div class="step-text"><strong>Je lis votre demande</strong> et je reviens vers vous par téléphone, email ou WhatsApp selon ce qui vous convient.</div>
       </div>
       <div class="step-item">
         <div class="step-num">2</div>
-        <div class="step-text"><strong>On fixe une visite gratuite</strong> sans engagement pour évaluer votre logement et établir un devis précis.</div>
+        <div class="step-text"><strong>On fixe une visite gratuite</strong>, ou un échange par photos ou visio pour un logement Airbnb.</div>
       </div>
       <div class="step-item">
         <div class="step-num">3</div>

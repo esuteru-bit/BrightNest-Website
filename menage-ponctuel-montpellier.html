@@ -134,7 +134,7 @@
 }
 </script>
 <!-- Cookies : Google Analytics 4 n'est chargé qu'après consentement (Consent Mode v2) -->
-<script src="/cookie-consent.js?v=2"></script>
+<script src="/cookie-consent.js?v=3"></script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
@@ -143,13 +143,13 @@
   --green: #1B6B5A;
   --green-dark: #124a3f;
   --green-pale: rgba(27,107,90,0.08);
-  --amber: #E8931A;
+  --amber: #E8931A; --amber-text: #9C5A00;
   --amber-light: #F5B04A;
   --amber-pale: rgba(232,147,26,0.10);
   --cream: #F8F5EF;
   --cream-dark: #EDE9E0;
   --text: #1C2826;
-  --muted: #5A6E6A;
+  --muted: #526561;
   --white: #FFFFFF;
   --radius: 14px;
   --shadow: 0 2px 16px rgba(27,107,90,0.08);
@@ -183,14 +183,14 @@ img{max-width:100%;display:block}
 .hero{background:linear-gradient(135deg,#0f3d31 0%,#1B6B5A 50%,#2d8f78 100%);padding:88px 5% 96px;position:relative;overflow:hidden}
 .hero::before{content:'';position:absolute;inset:0;background:url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='%23ffffff' fill-opacity='0.03'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/svg%3E");pointer-events:none}
 .hero-inner{max-width:1140px;margin:0 auto;position:relative}
-.hero-tag{display:inline-flex;align-items:center;gap:10px;background:var(--amber);color:#fff;padding:9px 22px;border-radius:50px;font-size:.9rem;font-weight:700;margin-bottom:28px;box-shadow:0 4px 20px rgba(232,147,26,.4)}
+.hero-tag{display:inline-flex;align-items:center;gap:10px;background:var(--amber);color:#1a0f00;padding:9px 22px;border-radius:50px;font-size:.9rem;font-weight:700;margin-bottom:28px;box-shadow:0 4px 20px rgba(232,147,26,.4)}
 .hero-loc{display:inline-flex;align-items:center;gap:6px;color:rgba(255,255,255,.7);font-size:.78rem;font-weight:600;text-transform:uppercase;letter-spacing:.08em;margin-bottom:18px}
 .hero h1{font-size:clamp(2.2rem,5vw,3.6rem);color:#fff;margin-bottom:20px;max-width:820px}
 .hero h1 em{font-style:italic;color:rgba(255,255,255,.75)}
 .hero-sub{font-size:1.02rem;color:rgba(255,255,255,.82);max-width:600px;margin-bottom:12px}
 .hero-body{font-size:.92rem;color:rgba(255,255,255,.6);max-width:580px;margin-bottom:34px;line-height:1.75}
 .hero-actions{display:flex;gap:14px;flex-wrap:wrap;margin-bottom:18px}
-.btn-primary{background:var(--amber);color:#fff;padding:14px 32px;border-radius:50px;font-weight:700;font-size:.95rem;border:none;cursor:pointer;transition:all .2s;display:inline-block;box-shadow:0 4px 16px rgba(232,147,26,.4)}
+.btn-primary{background:var(--amber);color:#1a0f00;padding:14px 32px;border-radius:50px;font-weight:700;font-size:.95rem;border:none;cursor:pointer;transition:all .2s;display:inline-block;box-shadow:0 4px 16px rgba(232,147,26,.4)}
 .btn-primary:hover{background:#d07c10;transform:translateY(-2px)}
 .btn-outline{border:1.5px solid rgba(255,255,255,.4);color:#fff;padding:12px 26px;border-radius:50px;font-weight:500;font-size:.92rem;transition:all .2s;display:inline-block}
 .btn-outline:hover{background:rgba(255,255,255,.1)}
@@ -210,7 +210,7 @@ img{max-width:100%;display:block}
 .section-white{background:var(--white)}
 .section-inner{max-width:1140px;margin:0 auto}
 .section-tag{display:inline-block;background:var(--green-pale);border:1px solid rgba(27,107,90,.15);color:var(--green);font-size:.7rem;font-weight:600;text-transform:uppercase;letter-spacing:.1em;padding:4px 12px;border-radius:50px;margin-bottom:14px}
-.section-tag.amber{background:var(--amber-pale);border-color:rgba(232,147,26,.2);color:var(--amber)}
+.section-tag.amber{background:var(--amber-pale);border-color:rgba(232,147,26,.2);color:var(--amber-text)}
 .section-header{margin-bottom:52px}
 .section-header h2{font-size:clamp(1.9rem,3.5vw,2.8rem);color:var(--text);margin-bottom:12px}
 .section-header h2 em{color:var(--green);font-style:italic}
@@ -221,7 +221,7 @@ img{max-width:100%;display:block}
 .usecase-card{background:var(--white);border:1.5px solid var(--cream-dark);border-radius:var(--radius);padding:20px 22px;box-shadow:var(--shadow);transition:all .2s}
 .usecase-card:hover{border-color:var(--green);background:var(--green-pale);transform:translateY(-2px)}
 .usecase-ico{font-size:1.6rem;margin-bottom:9px}
-.usecase-card h4{font-family:'DM Sans',sans-serif;font-size:.88rem;font-weight:700;color:var(--text);margin-bottom:4px}
+.usecase-card h3{font-family:'DM Sans',sans-serif;font-size:.88rem;font-weight:700;color:var(--text);margin-bottom:4px}
 .usecase-card p{font-size:.78rem;color:var(--muted);line-height:1.55}
 
 /* PRICING */
@@ -232,11 +232,11 @@ img{max-width:100%;display:block}
 .price-tile{background:var(--cream);border:1px solid var(--cream-dark);border-radius:10px;padding:14px 10px;text-align:center}
 .price-tile-label{font-size:.72rem;color:var(--muted);margin-bottom:6px;font-weight:600;text-transform:uppercase;letter-spacing:.05em}
 .price-tile-val{font-family:'Cormorant Garamond',serif;font-size:1.6rem;font-weight:700;color:var(--green);line-height:1}
-.price-tile-after{font-size:.68rem;color:var(--amber);font-weight:600;margin-top:4px}
+.price-tile-after{font-size:.68rem;color:var(--amber-text);font-weight:600;margin-top:4px}
 .price-tile-unit{font-size:.72rem;color:var(--muted);margin-top:3px}
 .price-tile.devis .price-tile-val{font-size:1rem;color:var(--muted);font-weight:400}
 .forfait-block{background:var(--white);border:1px solid var(--cream-dark);border-radius:var(--radius);padding:28px 32px;max-width:780px;margin:0 auto 28px;box-shadow:var(--shadow)}
-.forfait-block-tag{display:inline-block;font-size:.65rem;font-weight:700;text-transform:uppercase;letter-spacing:.1em;color:var(--amber);margin-bottom:8px}
+.forfait-block-tag{display:inline-block;font-size:.65rem;font-weight:700;text-transform:uppercase;letter-spacing:.1em;color:var(--amber-text);margin-bottom:8px}
 .forfait-block h3{font-size:1.3rem;color:var(--text);margin-bottom:6px}
 .forfait-sub{font-size:.85rem;color:var(--muted);line-height:1.65;margin-bottom:20px}
 .forfait-header{display:flex;justify-content:space-between;align-items:flex-start;gap:16px;margin-bottom:20px;flex-wrap:wrap}
@@ -266,7 +266,7 @@ img{max-width:100%;display:block}
 
 .reviews-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px}
 .rcard{background:var(--white);border:1px solid var(--cream-dark);border-radius:var(--radius);padding:26px;box-shadow:var(--shadow)}
-.rcard-stars{color:var(--amber);font-size:.85rem;letter-spacing:2px;margin-bottom:8px}
+.rcard-stars{color:var(--amber-text);font-size:.85rem;letter-spacing:2px;margin-bottom:8px}
 .rcard-type{font-size:.68rem;font-weight:600;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);margin-bottom:10px}
 .rcard-text{font-size:.88rem;color:var(--muted);line-height:1.7;font-style:italic;margin-bottom:16px}
 .rcard-author{display:flex;align-items:center;gap:10px}
@@ -308,7 +308,7 @@ img{max-width:100%;display:block}
 
 .cta-band{background:var(--green);padding:60px 5%;text-align:center}
 .cta-band h2{font-size:clamp(1.6rem,3vw,2.4rem);color:#fff;margin-bottom:11px}
-.cta-band p{color:rgba(255,255,255,.75);font-size:.95rem;margin-bottom:26px}
+.cta-band p{color:rgba(255,255,255,.9);font-size:.95rem;margin-bottom:26px}
 .btn-white{background:#fff;color:var(--green);padding:14px 34px;border-radius:50px;font-weight:700;font-size:.95rem;border:none;cursor:pointer;transition:all .2s;display:inline-block;box-shadow:0 4px 16px rgba(0,0,0,.12)}
 .btn-white:hover{transform:translateY(-2px)}
 
@@ -317,14 +317,14 @@ footer{background:var(--text);padding:38px 5%}
 .footer-logo{font-family:'Cormorant Garamond',serif;font-size:1.15rem;font-weight:700}
 .footer-logo .bright{color:#fff}
 .footer-logo .nest{color:var(--amber-light)}
-.footer-siret{width:100%;text-align:center;font-size:.72rem;color:rgba(255,255,255,.22);border-top:1px solid rgba(255,255,255,.08);padding-top:14px;margin-top:8px}
+.footer-siret{width:100%;text-align:center;font-size:.72rem;color:rgba(255,255,255,.72);border-top:1px solid rgba(255,255,255,.08);padding-top:14px;margin-top:8px}
 .footer-links{display:flex;gap:14px 18px;flex-wrap:wrap;justify-content:center}
-.footer-links a{font-size:.76rem;color:rgba(255,255,255,.35);transition:color .2s}
+.footer-links a{font-size:.76rem;color:rgba(255,255,255,.72);transition:color .2s}
 .footer-links a:hover{color:#fff}
-.footer-text{font-size:.78rem;color:rgba(255,255,255,.45);text-align:center;max-width:320px}
+.footer-text{font-size:.78rem;color:rgba(255,255,255,.72);text-align:center;max-width:320px}
 
-.wa-float{position:fixed;bottom:28px;right:28px;z-index:9000;display:flex;align-items:center;gap:10px;background:#25D366;color:#fff;padding:13px 20px 13px 16px;border-radius:50px;font-size:.85rem;font-weight:700;box-shadow:0 4px 20px rgba(37,211,102,.45);transition:all .25s;text-decoration:none}
-.wa-float:hover{background:#1ebe5d;transform:translateY(-3px)}
+.wa-float{position:fixed;bottom:28px;right:28px;z-index:9000;display:flex;align-items:center;gap:10px;background:#1A7F45;color:#fff;padding:13px 20px 13px 16px;border-radius:50px;font-size:.85rem;font-weight:700;box-shadow:0 4px 20px rgba(37,211,102,.45);transition:all .25s;text-decoration:none}
+.wa-float:hover{background:#156B39;transform:translateY(-3px)}
 .wa-float svg{width:22px;height:22px;fill:#fff;flex-shrink:0}
 
 .breadcrumb{background:var(--white);border-bottom:1px solid var(--cream-dark);padding:10px 5%;font-size:.78rem;color:var(--muted)}
@@ -354,7 +354,7 @@ footer{background:var(--text);padding:38px 5%}
 .autre-card{background:var(--white);border:1px solid var(--cream-dark);border-radius:var(--radius);padding:28px 28px 22px;box-shadow:var(--shadow);display:flex;flex-direction:column;gap:10px;transition:transform .2s,box-shadow .2s}
 .autre-card:hover{transform:translateY(-4px);box-shadow:var(--shadow-md)}
 .autre-card-ico{width:46px;height:46px;background:var(--green-pale);border-radius:12px;display:flex;align-items:center;justify-content:center;font-size:1.4rem;flex-shrink:0}
-.autre-card h4{font-family:'DM Sans',sans-serif;font-size:.95rem;font-weight:700;color:var(--text)}
+.autre-card h3{font-family:'DM Sans',sans-serif;font-size:.95rem;font-weight:700;color:var(--text)}
 .autre-card p{font-size:.83rem;color:var(--muted);line-height:1.65;flex:1}
 .autre-card-link{display:inline-flex;align-items:center;gap:6px;color:var(--green);font-size:.83rem;font-weight:600;margin-top:4px;transition:gap .15s}
 .autre-card:hover .autre-card-link{gap:10px}
@@ -377,6 +377,7 @@ footer{background:var(--text);padding:38px 5%}
 .ba-cta-wrap{text-align:center;margin-top:40px}
 .ba-proof-note{font-size:.8rem;color:var(--muted);margin-bottom:18px;font-style:italic}
 @media(max-width:720px){.ba-grid{grid-template-columns:1fr}.ba-card.wide{grid-column:1}}
+.nav-logo,.nav-links a,.footer-links a{display:inline-flex;align-items:center;justify-content:center;min-height:44px;min-width:44px}.footer-links{row-gap:0}.hamburger{min-width:44px;min-height:44px;align-items:center;justify-content:center}.footer-siret a,.c-val a,.breadcrumb a,.zones-note a,p a:not([class]),div > a:not([class]),.tax-source a,.cf-email{padding:15px 0}.breadcrumb a:not([class]){padding:15px 1px}.form-group input,.form-group select,.btn-submit{min-height:44px}.form-check label{min-height:44px;display:flex;align-items:center}.form-check input{width:20px;height:20px;flex-shrink:0}
 </style>
 </head>
 <body>
@@ -455,43 +456,43 @@ footer{background:var(--text);padding:38px 5%}
     <div class="usecases-grid">
       <div class="usecase-card">
         <div class="usecase-ico">📋</div>
-        <h4>Avant état des lieux de sortie</h4>
+        <h3>Avant état des lieux de sortie</h3>
         <p>Maximisez vos chances de récupérer votre dépôt de garantie avec un nettoyage professionnel et documenté.</p>
       </div>
       <div class="usecase-card">
         <div class="usecase-ico">📦</div>
-        <h4>Déménagement</h4>
+        <h3>Déménagement</h3>
         <p>Logement vide à rendre propre avant de partir, ou nouveau logement à nettoyer avant d'emménager.</p>
       </div>
       <div class="usecase-card">
         <div class="usecase-ico">🔨</div>
-        <h4>Après travaux</h4>
+        <h3>Après travaux</h3>
         <p>Poussière, plâtre, traces, je remets le logement en état après une rénovation ou des travaux.</p>
       </div>
       <div class="usecase-card">
         <div class="usecase-ico">🌸</div>
-        <h4>Grand nettoyage de printemps</h4>
+        <h3>Grand nettoyage de printemps</h3>
         <p>On remet tout à zéro une fois par an : placards, four, frigo, jointures, angles oubliés.</p>
       </div>
       <div class="usecase-card">
         <div class="usecase-ico">🔑</div>
-        <h4>Entre deux locataires</h4>
+        <h3>Entre deux locataires</h3>
         <p>Départ d'un locataire, arrivée d'un nouveau : remise en état soignée pour repartir sur de bonnes bases.</p>
         <p style="margin-top:6px;font-style:italic;">Non éligible au crédit d'impôt (logement non occupé à titre personnel)</p>
       </div>
       <div class="usecase-card">
         <div class="usecase-ico">🏖️</div>
-        <h4>Résidence secondaire</h4>
+        <h3>Résidence secondaire</h3>
         <p>Logement inoccupé plusieurs mois ? Une intervention ponctuelle pour tout remettre en état avant votre arrivée.</p>
       </div>
       <div class="usecase-card">
         <div class="usecase-ico">🎉</div>
-        <h4>Après une fête ou un événement</h4>
+        <h3>Après une fête ou un événement</h3>
         <p>Remise en état complète après une réception ou un événement dans votre logement.</p>
       </div>
       <div class="usecase-card">
         <div class="usecase-ico">🧓</div>
-        <h4>Grand nettoyage occasionnel</h4>
+        <h3>Grand nettoyage occasionnel</h3>
         <p>Pour les personnes dont la mobilité ne permet plus d'assurer un nettoyage en profondeur seules.</p>
       </div>
     </div>
@@ -607,7 +608,7 @@ footer{background:var(--text);padding:38px 5%}
       </div>
     </div>
 
-    <div style="background:var(--amber-pale);border:1px solid rgba(232,147,26,.25);border-radius:8px;padding:12px 16px;font-size:.84rem;color:var(--amber);font-weight:600;text-align:center;max-width:780px;margin:0 auto 28px;">
+    <div style="background:var(--amber-pale);border:1px solid rgba(232,147,26,.25);border-radius:8px;padding:12px 16px;font-size:.84rem;color:var(--amber-text);font-weight:600;text-align:center;max-width:780px;margin:0 auto 28px;">
       * Prix après crédit d'impôt de 50 % pour les particuliers, dans les conditions légales, hors paiement en espèces (déclaration SAP n° SAP951623024)
     </div>
     <p style="font-size:.78rem;color:var(--muted);margin:0 auto 20px;max-width:780px;text-align:center;line-height:1.6;">Un devis personnalisé gratuit vous est remis dès que le prix total est supérieur ou égal à 100 € TTC, ou sur simple demande. Toutes les prestations sont réalisées en mode prestataire : BrightNest Services intervient directement, le client n'est pas employeur. Annulation : au moins 48h avant l'intervention. En deçà, la prestation peut être facturée à hauteur de 50 %. Assurance responsabilité civile professionnelle, attestation disponible sur demande.</p>
@@ -705,7 +706,7 @@ footer{background:var(--text);padding:38px 5%}
     <div class="section-tag" style="margin-bottom:16px;">Résultat réel</div>
     <div class="ba-card" style="text-align:left;margin-bottom:32px;">
       <div class="ba-img-wrap">
-        <img src="/nettoyage-four-montpellier-avant-apres.webp" alt="Nettoyage four Montpellier avant après | BrightNest Services" width="1200" height="800" loading="lazy" decoding="async">
+        <img src="/nettoyage-four-montpellier-avant-apres.webp" alt="Four avant et après nettoyage" width="1200" height="790" loading="lazy" decoding="async">
         <div class="ba-labels"><span class="ba-label avant">Avant</span><span class="ba-label apres">Après</span></div>
       </div>
       <div class="ba-info">
@@ -714,7 +715,7 @@ footer{background:var(--text);padding:38px 5%}
         <span class="ba-tag">Grand nettoyage ponctuel</span>
       </div>
     </div>
-    <a href="#contact" class="btn-primary" style="background:var(--green);box-shadow:0 4px 16px rgba(27,107,90,.3);">Demander mon devis gratuit</a>
+    <a href="#contact" class="btn-primary" style="background:var(--green);color:#fff;box-shadow:0 4px 16px rgba(27,107,90,.3);">Demander mon devis gratuit</a>
     <p style="margin-top:12px;font-size:.78rem;color:var(--muted);">Première intervention sans engagement. Réponse sous 24 h ouvrées.</p>
   </div>
 </section>
@@ -781,13 +782,13 @@ footer{background:var(--text);padding:38px 5%}
     <div class="autres-grid">
       <a href="/nettoyage-appartement-montpellier" class="autre-card">
         <div class="autre-card-ico">🏠</div>
-        <h4>Ménage régulier à domicile</h4>
+        <h3>Ménage régulier à domicile</h3>
         <p>Hebdomadaire, bimensuel ou mensuel. Un planning fixe, une interlocutrice unique, un logement toujours impeccable. Éligible crédit d'impôt 50%.</p>
         <span class="autre-card-link">Découvrir le ménage régulier →</span>
       </a>
       <a href="/nettoyage-airbnb-montpellier" class="autre-card">
         <div class="autre-card-ico">🔑</div>
-        <h4>Nettoyage inter-séjours Airbnb</h4>
+        <h3>Nettoyage inter-séjours Airbnb</h3>
         <p>Check-out, remise en état complète, préparation avant l'arrivée du voyageur suivant. Gestion des rotations sans stress, standard hôtelier garanti.</p>
         <span class="autre-card-link">Découvrir le service Airbnb →</span>
       </a>
@@ -826,16 +827,16 @@ footer{background:var(--text);padding:38px 5%}
           <input type="hidden" name="prestation" value="Grand nettoyage ponctuel">
           <div style="display:none"><label>Ne pas remplir : <input name="bot-field"></label></div>
           <div class="form-row">
-            <div class="form-group"><label>Prénom *</label><input type="text" name="prenom" placeholder="Votre prénom" required></div>
-            <div class="form-group"><label>Nom *</label><input type="text" name="nom" placeholder="Votre nom" required></div>
+            <div class="form-group"><label for="f-prenom">Prénom *</label><input type="text" id="f-prenom" name="prenom" autocomplete="given-name" placeholder="Votre prénom" required></div>
+            <div class="form-group"><label for="f-nom">Nom *</label><input type="text" id="f-nom" name="nom" autocomplete="family-name" placeholder="Votre nom" required></div>
           </div>
           <div class="form-row">
-            <div class="form-group"><label>Téléphone *</label><input type="tel" name="telephone" placeholder="06 XX XX XX XX" required></div>
-            <div class="form-group"><label>E-mail</label><input type="email" name="email" placeholder="votre@email.fr"></div>
+            <div class="form-group"><label for="f-telephone">Téléphone *</label><input type="tel" id="f-telephone" name="telephone" autocomplete="tel" placeholder="06 XX XX XX XX" required></div>
+            <div class="form-group"><label for="f-email">E-mail</label><input type="email" id="f-email" name="email" autocomplete="email" placeholder="votre@email.fr"></div>
           </div>
           <div class="form-group">
-            <label>Superficie du logement *</label>
-            <select name="superficie" required>
+            <label for="f-superficie">Superficie du logement *</label>
+            <select id="f-superficie" name="superficie" required>
               <option value="" disabled selected>Choisissez la superficie</option>
               <option>Studio / T1</option>
               <option>T2</option>
@@ -844,8 +845,8 @@ footer{background:var(--text);padding:38px 5%}
             </select>
           </div>
           <div class="form-group">
-            <label>Type d'intervention *</label>
-            <select name="type_intervention" required>
+            <label for="f-type_intervention">Type d'intervention *</label>
+            <select id="f-type_intervention" name="type_intervention" required>
               <option value="" disabled selected>Pourquoi ce grand nettoyage ?</option>
               <option>Avant état des lieux de sortie</option>
               <option>Déménagement (logement vide)</option>
@@ -856,9 +857,9 @@ footer{background:var(--text);padding:38px 5%}
               <option>Autre</option>
             </select>
           </div>
-          <div class="form-group"><label>Quartier / adresse</label><input type="text" name="quartier" placeholder="Ex : Antigone, Les Arceaux, Port Marianne…"></div>
-          <div class="form-group"><label>Date souhaitée (si contrainte)</label><input type="text" name="date" placeholder="Ex : Avant le 15 avril, urgent…"></div>
-          <div class="form-group"><label>Votre message (optionnel)</label><textarea name="message" placeholder="État du logement, zones prioritaires, accès, questions…"></textarea></div>
+          <div class="form-group"><label for="f-quartier">Quartier</label><input type="text" id="f-quartier" name="quartier" placeholder="Ex : Antigone, Les Arceaux, Port Marianne…"></div>
+          <div class="form-group"><label for="f-date">Date souhaitée (si contrainte)</label><input type="text" id="f-date" name="date" placeholder="Ex : Avant le 15 avril, urgent…"></div>
+          <div class="form-group"><label for="f-message">Votre message (optionnel). N'indiquez ni code d'accès ni code d'alarme.</label><textarea id="f-message" name="message" placeholder="État du logement, zones prioritaires, questions…"></textarea></div>
           <div class="form-check">
             <input type="checkbox" name="info_credit_impot" id="taxCheck">
             <label for="taxCheck">🔖 Je souhaite des informations sur le crédit d'impôt 50%</label>
@@ -929,6 +930,7 @@ document.addEventListener('click', function(e){
     }
   }
 });
+(function(){var w=document.querySelector('.wa-float');if(!w)return;var t=0;function chk(){t=0;w.style.visibility='hidden';var r=w.getBoundingClientRect(),hit=false;[[r.left+2,r.top+2],[r.right-2,r.top+2],[r.left+2,r.bottom-2],[r.right-2,r.bottom-2],[(r.left+r.right)/2,(r.top+r.bottom)/2]].forEach(function(p){var e=document.elementFromPoint(p[0],p[1]);if(e&&e.closest('a,button,input,select,textarea,label,form,footer'))hit=true;});w.style.visibility=hit?'hidden':'';}function q(){if(!t)t=requestAnimationFrame(chk);}addEventListener('scroll',q,{passive:true});addEventListener('resize',q);addEventListener('load',q);document.addEventListener('transitionend',q);document.addEventListener('animationend',q);chk();})();
 </script>
 
 </body>
